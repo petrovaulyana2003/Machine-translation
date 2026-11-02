@@ -1,0 +1,121 @@
+segment_id,source,reference
+s001,"In 2022, more than 600,000 public slow charging points were installed globally.",В 2022 году во всем мире было установлено более 600 000 общественных пунктов медленной зарядки.
+s002,The European Alternative Fuels Observatory provides a reliable benchmark for understanding these elements.,Европейская обсерватория альтернативных видов топлива предусматривает надежные целевые ориентиры для понимания этих аспектов.
+s003,Adequate charging infrastructure is an essential component of the ecosystem.,Одним из важнейших элементов экосистемы служит адекватная зарядная инфраструктура.
+s004,"Even within a country, the required amount of charging stations will differ per region.",Даже в пределах одной страны требующееся число зарядных станций будет различаться по регионам.
+s005,"To establish a definition for 'sufficient' charging infrastructure, Key Performance Indicators have been developed.",Для определения «достаточной» зарядной инфраструктуры были разработаны ключевые показатели эффективности.
+s006,"When establishing specific target values for the aforementioned KPI's, it is essential to consider them.",Конкретные целевые значения для упомянутых выше КПЭ крайне важно учитывать.
+s007,A charging network with limited interoperability can pose challenges.,Зарядная сеть с ограниченной интероперабельностью может создавать проблемы.
+s008,"This section provides an overview of the terms and definitions related to charging stations, and the standards adopted.","В настоящем разделе представлен обзор терминов и определений, относящихся к зарядным станциям, а также принятых стандартов."
+s009,"In this study, we use the more general term ""charging"".",В настоящем исследовании использован более общий термин «зарядка».
+s010,An AC charging station directly provides AC to the EV.,Станция зарядки переменным током подает переменный ток напрямую в ЭМ.
+s011,Any DC charging station converts AC from the grid to DC.,Любая станция зарядки постоянным током преобразует переменный ток из сети в постоянный.
+s012,DC chargers can provide higher capacities directly to the EV.,Устройства зарядки постоянным током могут обеспечивать более высокие значения мощности непосредственно для ЭМ.
+s013,It makes sense to distinguish between charging capacities.,"Помимо определения пунктов зарядки, имеет смысл провести различие между зарядными способностями."
+s014,"In the European Union, the Type 2 connector has been prescribed for AC charging.",В Европейском союзе для зарядки переменным током предписан разъем типа 2.
+s015,"High power recharging points shall be equipped, for interoperability purposes, with connectors of Type 2.",Высокомощные пункты подзарядки электромобилей оснащаются для обеспечения интероперабельности разъемами типа 2.
+s016,Some carmakers have recently chosen to adopt the Tesla DC standard for their vehicles.,Некоторые автопроизводители недавно решили принять стандарт постоянного тока «Теслы» для своих автомобилей.
+s017,"Apparently, even on hardware interoperability, consolidation is still taking place.","Очевидно, что консолидация происходит даже по аспектам интероперабельности аппаратного обеспечения."
+s018,A new Megawatt Charging Standard is in development for heavy-duty vehicles.,В настоящее время разрабатывается новый стандарт мегаваттной зарядки для транспортных средств большой грузоподъемности.
+s019,This initiative provides heavy-duty trucks with a charging capacity potentially of almost 4MW.,Эта инициатива обеспечивает тяжелые грузовики зарядной мощностью почти в 4 МВт.
+s020,"The MCS concept ranges beyond a charging system and connector, but includes recommendations on software standards.","Концепция мегаваттной зарядки не согласуется с зарядной системой и разъемами, но соответствует рекомендациям по стандартам программного обеспечения."
+s021,The European Union and the United States have cooperated to develop a shared vision on a standard for charging electric heavy-duty vehicles.,Европейский союз и Соединенные Штаты Америки занимаются разработкой общего видения стандарта зарядки электромобилей большой грузоподъемности.
+s022,The alignment of our approaches to standardization will be critical for the roll-out of dedicated recharging infrastructure.,Согласование подходов к стандартизации будет иметь решающее значение для развертывания специализированной зарядной инфраструктуры.
+s023,"When defining the charging function, a distinction is often made between public and private charging.",При определении функции зарядки зачастую проводится различие между общественными и частными вариантами зарядки.
+s024,Public charging refers to providing non-discriminatory access to charging.,Общественный вариант подразумевает предоставление недискриминационного доступа к зарядке.
+s025,Private charging involves charging for personal use.,"Частный вариант зарядки предусматривает зарядку, предназначенную для личного пользования."
+s026,The deployment of public charging is largely affected by policy choices of local governments.,Развертывание общественной зарядной системы в значительной степени зависит от выбора стратегий местными органами власти.
+s027,Access is considered to be unrestricted: every EV driver is able to charge at any period of time.,"Доступ считается неограниченным, когда каждый водитель ЭМ может заряжать его в любое время."
+s028,Semi-public charging is charging for public use on private territory.,Полуобщественный вариант зарядки — это зарядка для общественного пользования на частной территории.
+s029,"Restrictions may be present, either through access restrictions or restrictions in user groups.",Ограничения могут быть предусмотрены на уровне доступа или групп пользователей.
+s030,This category is called 'semi-public' because the purpose is to provide a charging service.,"Данная категория обозначена как полуобщественная, так как она нацелена на предоставление зарядного сервиса."
+s031,These charging stations will not be displayed on any map or navigation service.,Эти зарядные станции не будут указываться ни на одной из карт или в контексте навигационного сервиса.
+s032,The usage statistics often rely on publicly accessible charging infrastructure.,Статистические данные об использовании зачастую основываются на учете общедоступной зарядной инфраструктуры.
+s033,Private charging can account for up to 75 per cent of the total charging network.,На частную зарядную инфраструктуру может приходиться до 75 % всей зарядной сети.
+s034,Public government may want to develop policies that distinguish between public and semi-public charging station deployment.,"Государственные органы, возможно, пожелают разработать стратегии, предусматривающие различие между общественными и полуобщественными зарядными станциями."
+s035,A typical long-term strategy for charging infrastructure involves several steps.,Обычная долгосрочная стратегия развития инфраструктуры зарядки предусматривает несколько этапов.
+s036,Deployment of a DC fast charging network to provide basic coverage.,Развертывание сети быстрой зарядки постоянным током для обеспечения базового покрытия.
+s037,"Deployment of an extensive AC charging network, allowing ubiquitous charging during long-stay parking.","Развертывание широкой сети зарядки переменным током, обеспечивающей повсеместную зарядку во время продолжительной стоянки."
+s038,Extend use cases and business models to provide better services.,Расширение вариантов использования и бизнес-моделей для предоставления более качественных услуг.
+s039,Cost: Home or depot charging is the preferred option for EV charging.,Стоимость: зарядка на дому или на базе служит предпочтительным вариантом зарядки ЭМ.
+s040,Convenience: Home or depot charging enables overnight charging.,Удобство: зарядка на дому или на базе позволяет заряжать аккумуляторную батарею в ночное время.
+s041,Grid impact: Slow charging is compatible with smart charging and vehicle-to-grid operations.,Воздействие на сеть: медленная зарядка совместима с интеллектуальной зарядкой и подключением транспортного средства к общей электросети.
+s042,"As the EV stock grows, a smaller proportion of owners will have access to home charging.",С ростом парка ЭМ все меньшая доля их владельцев будет иметь доступ к зарядке на дому.
+s043,Establish a reliable functioning network of EV charging points with sufficient capacity to meet user demand.,"Создание надежно функционирующей сети пунктов зарядки ЭМ с мощностью, достаточной для удовлетворения спроса пользователей."
+s044,Achieve high levels of user satisfaction with public EV charging services.,Достижение высокого уровня удовлетворенности пользователей общественным сервисом зарядки ЭМ.
+s045,Create a competitive market for EV charging that drives fair prices for users.,"Создание конкурентного рынка зарядки ЭМ, обеспечивающего справедливые цены для пользователей."
+s046,Integrate EV charging within a wider eco-mobility strategy.,Интегрирование зарядки электромобилей в более широкую стратегию экономичности.
+s047,This requires a significant investment which need to be covered by private and/or public investments.,"Для этого требуются значительные капиталовложения, которые должны покрываться за счет частных и/или государственных средств."
+s048,Public contract: The public authority controls the installation and use of the infrastructure.,Публичный контракт: государственный орган контролирует аспекты установки и использования инфраструктуры.
+s049,Joint venture: The public authority and private partner share control of the infrastructure.,Совместное предприятие: государственный орган и частный партнер совместно контролируют инфраструктуру.
+s050,Concession: The public authority retains some control over the operation of the infrastructure.,Концессия: государственный орган сохраняет определенный контроль за аспектами функционирования инфраструктуры.
+s051,The risks are typically transferred to the private partner.,Все риски обычно передаются частному партнеру.
+s052,The private partner finances the capital and maintenance expenditure.,Частный партнер финансирует капитальные затраты и расходы на техническое обслуживание.
+s053,Availability-based contract: the infrastructure must be continually available for its intended use.,"Контракт, основанный на эксплуатационной готовности: инфраструктура должна быть постоянно доступна для использования."
+s054,The private partner is paid by the public authority over the duration of the contract.,Частный партнер получает платежи в течение всего срока действия контракта.
+s055,License: The private partner controls the infrastructure and retains most of the project risks.,Лицензия: частный партнер контролирует инфраструктуру и несет большую часть проектных рисков.
+s056,The concession model is considered the most frequently used model in Europe.,Концессионная модель считается наиболее часто используемой в Европе.
+s057,"In the US, startups such as Tesla have been instrumental for the inception of a mature charging infrastructure network.","В США важную роль в создании полноценной сети зарядной инфраструктуры сыграли такие компании, как «Tesla»."
+s058,"In Europe, the incumbent network of energy utilities has played a dominant role in the uptake of charging infrastructure.",В Европе доминирующую роль в распространении зарядной инфраструктуры играет сеть действующих энергетических компаний.
+s059,"Within Europe, each country has developed a different market model.",В Европе каждая из стран разработала собственную рыночную модель.
+s060,Every service provider that wants to enter the Portuguese market for EV charging will need to register.,"Каждый поставщик услуг, желающий выйти на португальский рынок зарядки ЭМ, должен зарегистрироваться."
+s061,Every charging station manufacturer needs to be certified against the requirements.,Каждый изготовитель зарядных станций должен пройти сертификацию на соответствие требованиям.
+s062,"Although an open market, there is a strong central coordination to assure standardization.",При всей открытости рынка осуществляется активная центральная координация для обеспечения стандартизации.
+s063,National regulation describes certain technical requirements and protocols such as OCPP.,"В национальных правилах описаны определенные технические требования и такие протоколы, как ОПЗС."
+s064,The European Commission provides guidance through the Regulation.,Европейская комиссия выносит рекомендации через Регламент.
+s065,Differences in opinion remain as to what level of harmonization should be prescribed.,"Сохраняются разногласия по вопросу о том, какой именно уровень гармонизации следует предписать."
+s066,The type of market — the regulatory framework — differs per region and per country.,Тип рынка — нормативно-правовая база — различается в зависимости от региона и страны.
+s067,"Within each market model, both public and private actors are invested in innovations.","В рамках каждой рыночной модели как государственные, так и частные структуры принимают участие в инновациях."
+s068,Openness and interoperability are fundamental aspects of a market-driven sector like electric mobility and charging infrastructure.,"Основополагающими критериями такого сектора, как электромобильность и зарядная инфраструктура, являются открытость и интероперабельность."
+s069,Interoperability is a concept that refers to the ability of systems to operate together.,"Интероперабельность относится к числу понятий, обозначающих способность систем действовать совместно."
+s070,"Reduction of installation and integration costs, mainly due to not requiring conversion services.","Снижение затрат на установку и интеграцию, в основном за счет отсутствия потребности в услугах по преобразованию."
+s071,Efficient scale-up of services through reuse of interoperable components.,Эффективное расширение масштабов оказания услуг путем повторного использования интероперабельных компонентов.
+s072,A better competitive environment as technology 'lock-in' is prevented.,Улучшение конкурентной среды с учетом предотвращения замораживания технологий.
+s073,"When systems are interoperable, they may still make use of proprietary tools to achieve interoperability.","Если системы совместимы, то для достижения интероперабельности они могут использовать собственные инструменты."
+s074,The Committee defines six aspects of openness for open international standardization processes.,Комитет определяет шесть аспектов открытости для открытых процессов международной стандартизации.
+s075,"In the context of EV charging, an open sector relies on both interoperability and openness.","В контексте зарядки ЭМ открытый сектор опирается как на интероперабельность, так и на открытость."
+s076,Policymakers should periodically assess future developments to ensure a competitive marketplace.,Директивным органам следует периодически оценивать будущие изменения для обеспечения конкурентного рынка.
+s077,The Smart Grid Architecture Model identifies different layers of interoperability.,Модель архитектуры интеллектуальной сети выявляет различные уровни интероперабельности.
+s078,Hardware layer focuses on interoperability of connectors and plugs.,"Аппаратный уровень, в контексте которого основное внимание уделяется интероперабельности разъемов и штекеров."
+s079,Communication layer involves seamless communication between systems.,"Коммуникационный уровень, в рамках которого предполагается бесперебойная связь между системами."
+s080,"Information layer, the information that is being exchanged needs to be recognized.","Информационный уровень, в рамках которого речь идет об информации, которая должна распознаваться."
+s081,Service layer requires standardization to allow for services such as payment and roaming.,"Сервисный уровень, требующий стандартизации для обеспечения таких услуг, как платежи и роуминг."
+s082,Business layer necessitates a non-discriminatory regulatory framework to describe the 'rules of the game'.,"Бизнес-уровень, требующий недискриминационной нормативной базы для описания «правил игры»."
+s083,The degree of interoperability may vary per market.,Степень интероперабельности может варьироваться в зависимости от рынка.
+s084,The deployment of charging infrastructure has started with operators offering access to their networks.,"Развертывание зарядной инфраструктуры началось с того, что операторы стали предлагать доступ к своим сетям."
+s085,Direct payment solutions utilize interoperable payment systems such as credit card terminals.,"Для прямых платежей используются такие интероперабельные платежные системы, как терминалы кредитных карт."
+s086,"The subscription model offers several advantages, such as a customized customer experience.","Модель подписки имеет некоторые преимущества, такие как индивидуальный подход к клиенту."
+s087,The concept of roaming originates from the telecom sector.,Концепция роуминга происходит из телекоммуникационного сектора.
+s088,Implementing a contract-based model with interoperable EV roaming offers several benefits.,Внедрение основанной на договоре модели с интероперабельным роумингом для ЭМ дает ряд преимуществ.
+s089,EV drivers can charge their vehicles at any charging network without the need for multiple access methods.,Водители могут заряжать свои ЭМ от любой зарядной сети без необходимости использования нескольких методов доступа.
+s090,"Distribution System Operators, through CPOs, gain better control over grid congestion.",Операторы распределительных сетей через операторов зарядных станций контролируют перегрузку сети.
+s091,"When combining the above insights into a future proof market model, the following picture arises.","Если объединить вышеизложенные соображения в рамках формата будущей рыночной модели, то возникает картина."
+s092,An overview of most widely used charging protocols and standards is described below.,"Обзор наиболее широко используемых протоколов и стандартов, касающихся зарядки, приведен ниже."
+s093,Open Charge Point Protocol has been developed to make it possible to connect different types of charging stations.,Открытый протокол зарядной станции был разработан с целью обеспечить возможность подключения зарядных станций различных типов.
+s094,The deployment of charging infrastructure follows a similar pattern to other innovative sectors.,"Развертывание зарядной инфраструктуры происходит по той же схеме, что и в других инновационных секторах."
+s095,The focus on user friendliness can be made concrete by defining a customer journey.,Ориентация на удобство для пользователя может быть конкретизирована посредством определения поездки клиента.
+s096,EV drivers are proactive and investing a significant amount of time in gathering information.,Водители электромобилей инициативны и тратят значительное время на сбор информации.
+s097,"The primary selection criteria of charging stations are availability, charging speed and costs.","Основными критериями выбора зарядных станций являются доступность, скорость зарядки и стоимость."
+s098,A service benchmark has been developed to measure the user-friendliness of public charging.,Для определения степени удобства использования общественного варианта зарядки был разработан контрольный показатель качества обслуживания клиентов.
+s099,Part of the service definition of a charging station is the reliability.,Составным элементом определения качества обслуживания в рамках зарядной станции является надежность.
+s100,Reliability can be measured by the so-called up-time.,Оценка надежности зарядного устройства проводится с использованием времени безотказной работы.
+s101,The government encourages the installation of slow charging stations in residential parking areas.,Правительство стимулирует установку станций медленной зарядки на парковках жилых комплексов.
+s102,Companies operating charging infrastructure compete for the most advantageous locations.,"Компании, занимающиеся зарядной инфраструктурой, конкурируют за наиболее выгодные локации."
+s103,The electric vehicle controller manages the power flow from the battery to the motor.,Контроллер электромобиля управляет подачей энергии от батареи к двигателю.
+s104,Lithium-ion batteries have a higher energy density compared to older types.,Литий-ионные батареи имеют более высокую плотность энергии по сравнению с устаревшими типами.
+s105,The inverter converts direct current from the battery into alternating current for the electric motor.,Инвертор преобразует постоянный ток из аккумулятора в переменный для работы электродвигателя.
+s106,Manufacturers aim to reduce the cost of batteries to improve the competitiveness of electric vehicles.,Производители стремятся снизить стоимость аккумуляторов для повышения конкурентоспособности электромобилей.
+s107,A fast charging terminal allows replenishing the range by 200 kilometers in 15 minutes.,Терминал быстрой зарядки позволяет пополнить запас хода на 200 километров за 15 минут.
+s108,The active battery cooling system prevents overheating during fast charging.,Активная система охлаждения батареи предотвращает её перегрев во время быстрой зарядки.
+s109,Regenerative braking returns a portion of kinetic energy back to the battery.,Регенеративное торможение возвращает часть кинетической энергии обратно в аккумулятор.
+s110,The vehicle's software is regularly updated over the air.,Программное обеспечение автомобиля регулярно обновляется по беспроводной сети.
+s111,The electric drive provides instant torque at low speeds.,Электрический привод обеспечивает мгновенный крутящий момент на низких оборотах.
+s112,Wireless charging technology allows a vehicle to be charged without connecting a cable.,Технология беспроводной зарядки позволяет заряжать автомобиль без подключения кабеля.
+s113,Managing the battery temperature is critical for its longevity.,Управление температурой батареи имеет решающее значение для её долговечности.
+s114,Grid operators invest in upgrading distribution networks for electric vehicle charging.,Сетевые операторы инвестируют в модернизацию распределительных сетей для зарядки электромобилей.
+s115,The user interface of the charging station must be intuitive.,Пользовательский интерфейс зарядной станции должен быть интуитивно понятным.
+s116,Maintenance of charging stations includes regular inspection of connectors.,Техническое обслуживание зарядных станций включает регулярную проверку разъемов.
+s117,Safety standards require reliable insulation of high-voltage components.,Стандарты безопасности требуют надежной изоляции высоковольтных компонентов.
+s118,Drivers can pay for charging through a mobile application.,Водители могут оплачивать зарядку через мобильное приложение.
+s119,The demand for electric vehicles is growing faster than the charging network is developing.,"Спрос на электромобили растет быстрее, чем развивается зарядная сеть."
+s120,Operating an electric vehicle fleet requires considering seasonal changes in battery capacity.,Эксплуатация парка электромобилей требует учета сезонных изменений ёмкости батареи.

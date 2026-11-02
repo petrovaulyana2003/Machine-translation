@@ -1,0 +1,241 @@
+﻿model,term,n_words,n_tokens,tokens,is_word_level
+MarianMT,charging,1,1,▁charging,True
+MarianMT,observatory,1,1,▁observatory,True
+MarianMT,infrastructure,1,1,▁infrastructure,True
+MarianMT,charging station,2,2,▁charging ▁station,True
+MarianMT,key performance indicator,3,3,▁key ▁performance ▁indicator,True
+MarianMT,target value,2,2,▁target ▁value,True
+MarianMT,charging network,2,2,▁charging ▁network,True
+MarianMT,standard,1,1,▁standard,True
+MarianMT,term,1,1,▁term,True
+MarianMT,alternating current,2,2,▁alternating ▁current,True
+MarianMT,direct current,2,2,▁direct ▁current,True
+MarianMT,power,1,1,▁power,True
+MarianMT,charging capacity,2,2,▁charging ▁capacity,True
+MarianMT,connector,1,1,▁connector,True
+MarianMT,interoperability,1,2,▁in teroperability,False
+MarianMT,carmaker,1,2,▁car maker,False
+MarianMT,consolidation,1,1,▁consolidation,True
+MarianMT,megawatt charging,2,4,▁m egawa tt ▁charging,False
+MarianMT,charging power,2,2,▁charging ▁power,True
+MarianMT,software,1,1,▁software,True
+MarianMT,charging standard,2,2,▁charging ▁standard,True
+MarianMT,standardization,1,1,▁standardization,True
+MarianMT,charging function,2,2,▁charging ▁function,True
+MarianMT,public charging,2,2,▁public ▁charging,True
+MarianMT,private charging,2,2,▁private ▁charging,True
+MarianMT,deployment,1,1,▁deployment,True
+MarianMT,unrestricted access,2,2,▁unrestricted ▁access,True
+MarianMT,semi-public charging,2,4,▁semi - public ▁charging,False
+MarianMT,access restriction,2,2,▁access ▁restriction,True
+MarianMT,charging service,2,2,▁charging ▁service,True
+MarianMT,navigation service,2,2,▁navigation ▁service,True
+MarianMT,publicly accessible infrastructure,3,3,▁publicly ▁accessible ▁infrastructure,True
+MarianMT,private infrastructure,2,2,▁private ▁infrastructure,True
+MarianMT,strategy,1,1,▁strategy,True
+MarianMT,infrastructure development,2,2,▁infrastructure ▁development,True
+MarianMT,fast charging,2,2,▁fast ▁charging,True
+MarianMT,slow charging,2,2,▁slow ▁charging,True
+MarianMT,business model,2,2,▁business ▁model,True
+MarianMT,charging cost,2,2,▁charging ▁cost,True
+MarianMT,convenience,1,1,▁convenience,True
+MarianMT,smart charging,2,2,▁smart ▁charging,True
+MarianMT,home charging,2,2,▁home ▁charging,True
+MarianMT,demand,1,1,▁demand,True
+MarianMT,user satisfaction,2,2,▁user ▁satisfaction,True
+MarianMT,charging market,2,2,▁charging ▁market,True
+MarianMT,integration,1,1,▁integration,True
+MarianMT,investment,1,1,▁investment,True
+MarianMT,public contract,2,2,▁public ▁contract,True
+MarianMT,joint venture,2,2,▁joint ▁venture,True
+MarianMT,concession,1,1,▁concession,True
+MarianMT,risk,1,1,▁risk,True
+MarianMT,financing,1,1,▁financing,True
+MarianMT,availability-based contract,2,4,▁availability - based ▁contract,False
+MarianMT,payment,1,1,▁payment,True
+MarianMT,license,1,1,▁license,True
+MarianMT,concession model,2,2,▁concession ▁model,True
+MarianMT,company,1,1,▁company,True
+MarianMT,energy company,2,2,▁energy ▁company,True
+MarianMT,market model,2,2,▁market ▁model,True
+MarianMT,service provider,2,2,▁service ▁provider,True
+MarianMT,certification,1,1,▁certification,True
+MarianMT,coordination,1,1,▁coordination,True
+MarianMT,protocol,1,1,▁protocol,True
+MarianMT,regulation,1,1,▁regulation,True
+MarianMT,harmonization,1,1,▁harmonization,True
+MarianMT,regulatory framework,2,2,▁regulatory ▁framework,True
+MarianMT,innovation,1,1,▁innovation,True
+MarianMT,openness,1,1,▁openness,True
+MarianMT,concept,1,1,▁concept,True
+MarianMT,cost,1,1,▁cost,True
+MarianMT,scaling,1,1,▁scaling,True
+MarianMT,competitive environment,2,2,▁competitive ▁environment,True
+MarianMT,tool,1,1,▁tool,True
+MarianMT,barrier,1,1,▁barrier,True
+MarianMT,sector,1,1,▁sector,True
+MarianMT,policymaker,1,2,▁policy maker,False
+MarianMT,network architecture,2,2,▁network ▁architecture,True
+MarianMT,hardware layer,2,2,▁hardware ▁layer,True
+MarianMT,communication layer,2,2,▁communication ▁layer,True
+MarianMT,information layer,2,2,▁information ▁layer,True
+MarianMT,service layer,2,2,▁service ▁layer,True
+MarianMT,business layer,2,2,▁business ▁layer,True
+MarianMT,degree of interoperability,3,4,▁degree ▁of ▁in teroperability,False
+MarianMT,charging point operator,3,3,▁charging ▁point ▁operator,True
+MarianMT,payment system,2,2,▁payment ▁system,True
+MarianMT,advantage,1,1,▁advantage,True
+MarianMT,concept of roaming,3,5,▁concept ▁of ▁ro am ing,False
+MarianMT,roaming,1,3,▁ro am ing,False
+MarianMT,access method,2,2,▁access ▁method,True
+MarianMT,grid congestion,2,2,▁grid ▁congestion,True
+MarianMT,structured market model,3,3,▁structured ▁market ▁model,True
+MarianMT,overview,1,1,▁overview,True
+MarianMT,connection,1,1,▁connection,True
+MarianMT,pattern,1,1,▁pattern,True
+MarianMT,customer journey,2,2,▁customer ▁journey,True
+MarianMT,EV driver,2,3,▁E V ▁driver,False
+MarianMT,selection criterion,2,2,▁selection ▁criterion,True
+MarianMT,quality of service,3,3,▁quality ▁of ▁service,True
+MarianMT,reliability,1,1,▁reliability,True
+MarianMT,up-time,1,3,▁up - time,False
+MarianMT,slow charging station,3,3,▁slow ▁charging ▁station,True
+MarianMT,charging infrastructure,2,2,▁charging ▁infrastructure,True
+MarianMT,controller,1,1,▁controller,True
+MarianMT,battery,1,1,▁battery,True
+MarianMT,inverter,1,3,▁in ver ter,False
+MarianMT,manufacturer,1,1,▁manufacturer,True
+MarianMT,fast charging terminal,3,3,▁fast ▁charging ▁terminal,True
+MarianMT,cooling system,2,2,▁cooling ▁system,True
+MarianMT,regenerative braking,2,3,▁re generative ▁braking,False
+MarianMT,update,1,1,▁update,True
+MarianMT,electric drive,2,2,▁electric ▁drive,True
+MarianMT,wireless charging,2,2,▁wireless ▁charging,True
+MarianMT,temperature management,2,2,▁temperature ▁management,True
+MarianMT,distribution network,2,2,▁distribution ▁network,True
+MarianMT,user interface,2,2,▁user ▁interface,True
+MarianMT,maintenance,1,1,▁maintenance,True
+MarianMT,safety,1,1,▁safety,True
+MarianMT,mobile application,2,2,▁mobile ▁application,True
+MarianMT,demand for electric vehicles,4,4,▁demand ▁for ▁electric ▁vehicles,True
+MarianMT,operation,1,1,▁operation,True
+NLLB,charging,1,2,▁char ging,False
+NLLB,observatory,1,2,▁observat ory,False
+NLLB,infrastructure,1,1,▁infrastructure,True
+NLLB,charging station,2,3,▁char ging ▁station,False
+NLLB,key performance indicator,3,4,▁key ▁performance ▁indicat or,False
+NLLB,target value,2,2,▁target ▁value,True
+NLLB,charging network,2,3,▁char ging ▁network,False
+NLLB,standard,1,1,▁standard,True
+NLLB,term,1,1,▁term,True
+NLLB,alternating current,2,3,▁altern ating ▁current,False
+NLLB,direct current,2,2,▁direct ▁current,True
+NLLB,power,1,1,▁power,True
+NLLB,charging capacity,2,3,▁char ging ▁capacity,False
+NLLB,connector,1,2,▁conne ctor,False
+NLLB,interoperability,1,2,▁interopera bility,False
+NLLB,carmaker,1,2,▁car maker,False
+NLLB,consolidation,1,2,▁consolid ation,False
+NLLB,megawatt charging,2,5,▁me gaw att ▁char ging,False
+NLLB,charging power,2,3,▁char ging ▁power,False
+NLLB,software,1,1,▁software,True
+NLLB,charging standard,2,3,▁char ging ▁standard,False
+NLLB,standardization,1,2,▁standardi zation,False
+NLLB,charging function,2,3,▁char ging ▁function,False
+NLLB,public charging,2,3,▁public ▁char ging,False
+NLLB,private charging,2,3,▁private ▁char ging,False
+NLLB,deployment,1,3,▁dep lo yment,False
+NLLB,unrestricted access,2,5,▁un rest ri cted ▁access,False
+NLLB,semi-public charging,2,6,▁semi - pub lic ▁char ging,False
+NLLB,access restriction,2,3,▁access ▁restric tion,False
+NLLB,charging service,2,3,▁char ging ▁service,False
+NLLB,navigation service,2,3,▁navig ation ▁service,False
+NLLB,publicly accessible infrastructure,3,4,▁public ly ▁accessible ▁infrastructure,False
+NLLB,private infrastructure,2,2,▁private ▁infrastructure,True
+NLLB,strategy,1,1,▁strategy,True
+NLLB,infrastructure development,2,2,▁infrastructure ▁development,True
+NLLB,fast charging,2,3,▁fast ▁char ging,False
+NLLB,slow charging,2,3,▁slow ▁char ging,False
+NLLB,business model,2,2,▁business ▁model,True
+NLLB,charging cost,2,3,▁char ging ▁cost,False
+NLLB,convenience,1,2,▁conveni ence,False
+NLLB,smart charging,2,3,▁smart ▁char ging,False
+NLLB,home charging,2,3,▁home ▁char ging,False
+NLLB,demand,1,1,▁demand,True
+NLLB,user satisfaction,2,3,▁user ▁satisfa ction,False
+NLLB,charging market,2,3,▁char ging ▁market,False
+NLLB,integration,1,1,▁integration,True
+NLLB,investment,1,1,▁investment,True
+NLLB,public contract,2,2,▁public ▁contract,True
+NLLB,joint venture,2,3,▁joint ▁vent ure,False
+NLLB,concession,1,2,▁con cession,False
+NLLB,risk,1,1,▁risk,True
+NLLB,financing,1,2,▁finan cing,False
+NLLB,availability-based contract,2,6,▁ava ila bility - based ▁contract,False
+NLLB,payment,1,1,▁payment,True
+NLLB,license,1,1,▁license,True
+NLLB,concession model,2,3,▁con cession ▁model,False
+NLLB,company,1,1,▁company,True
+NLLB,energy company,2,2,▁energy ▁company,True
+NLLB,market model,2,2,▁market ▁model,True
+NLLB,service provider,2,2,▁service ▁provider,True
+NLLB,certification,1,2,▁certi fication,False
+NLLB,coordination,1,1,▁coordination,True
+NLLB,protocol,1,1,▁protocol,True
+NLLB,regulation,1,2,▁reg ulation,False
+NLLB,harmonization,1,2,▁harmoni zation,False
+NLLB,regulatory framework,2,3,▁regula tory ▁framework,False
+NLLB,innovation,1,1,▁innovation,True
+NLLB,openness,1,3,▁op enn ess,False
+NLLB,concept,1,1,▁concept,True
+NLLB,cost,1,1,▁cost,True
+NLLB,scaling,1,2,▁sc aling,False
+NLLB,competitive environment,2,3,▁compet itive ▁environment,False
+NLLB,tool,1,1,▁tool,True
+NLLB,barrier,1,2,▁bar rier,False
+NLLB,sector,1,1,▁sector,True
+NLLB,policymaker,1,3,▁polic ym aker,False
+NLLB,network architecture,2,3,▁network ▁archite cture,False
+NLLB,hardware layer,2,2,▁hardware ▁layer,True
+NLLB,communication layer,2,2,▁communication ▁layer,True
+NLLB,information layer,2,2,▁information ▁layer,True
+NLLB,service layer,2,2,▁service ▁layer,True
+NLLB,business layer,2,2,▁business ▁layer,True
+NLLB,degree of interoperability,3,4,▁degree ▁of ▁interopera bility,False
+NLLB,charging point operator,3,4,▁char ging ▁point ▁operator,False
+NLLB,payment system,2,2,▁payment ▁system,True
+NLLB,advantage,1,1,▁advantage,True
+NLLB,concept of roaming,3,4,▁concept ▁of ▁ro aming,False
+NLLB,roaming,1,2,▁ro aming,False
+NLLB,access method,2,2,▁access ▁method,True
+NLLB,grid congestion,2,3,▁grid ▁cong estion,False
+NLLB,structured market model,3,4,▁struct ured ▁market ▁model,False
+NLLB,overview,1,2,▁over view,False
+NLLB,connection,1,1,▁connection,True
+NLLB,pattern,1,1,▁pattern,True
+NLLB,customer journey,2,2,▁customer ▁journey,True
+NLLB,EV driver,2,2,▁EV ▁driver,True
+NLLB,selection criterion,2,4,▁sele ction ▁criteri on,False
+NLLB,quality of service,3,3,▁quality ▁of ▁service,True
+NLLB,reliability,1,3,▁re lia bility,False
+NLLB,up-time,1,3,▁up - time,False
+NLLB,slow charging station,3,4,▁slow ▁char ging ▁station,False
+NLLB,charging infrastructure,2,3,▁char ging ▁infrastructure,False
+NLLB,controller,1,2,▁control ler,False
+NLLB,battery,1,1,▁battery,True
+NLLB,inverter,1,2,▁inver ter,False
+NLLB,manufacturer,1,2,▁manufact urer,False
+NLLB,fast charging terminal,3,4,▁fast ▁char ging ▁terminal,False
+NLLB,cooling system,2,3,▁cool ing ▁system,False
+NLLB,regenerative braking,2,4,▁regener ative ▁br aking,False
+NLLB,update,1,1,▁update,True
+NLLB,electric drive,2,2,▁electric ▁drive,True
+NLLB,wireless charging,2,4,▁wir eless ▁char ging,False
+NLLB,temperature management,2,2,▁temperature ▁management,True
+NLLB,distribution network,2,2,▁distribution ▁network,True
+NLLB,user interface,2,2,▁user ▁interface,True
+NLLB,maintenance,1,1,▁maintenance,True
+NLLB,safety,1,1,▁safety,True
+NLLB,mobile application,2,2,▁mobile ▁application,True
+NLLB,demand for electric vehicles,4,4,▁demand ▁for ▁electric ▁vehicles,True
+NLLB,operation,1,1,▁operation,True
