@@ -1,0 +1,6 @@
+﻿case,segment_id,source,translation,bold_ok,list_ok,code_ok,numbers_ok
+bold,s001,"In 2022, more than 600,000 public **slow charging** points were installed globally.",В 2022 году во всем мире было установлено более 600 000 публичных точек **медленной зарядки**.,True,True,True,False
+list,s002,"- The European Alternative Fuels Observatory provides a reliable benchmark for understanding these elements.
+- Adequate charging infrastructure is an essential component of the ecosystem.","- Обсерватория альтернативных видов топлива в Европе предоставляет надежный ориентир для понимания этих элементов.
+- Достаточная инфраструктура зарядки является неотъемлемой частью экосистемы.",True,True,True,True
+code,s001,"In 2022, more than 600,000 public slow charging points were installed globally. Set `MAX_RATE = 200` in `config/params.yaml`.",В 2022 году во всем мире было установлено более 600 000 общественных точек медленной зарядки. Установите `MAX_RATE = 200` в `config/params.yaml`.,True,True,True,False
